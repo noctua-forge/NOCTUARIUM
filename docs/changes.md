@@ -8,7 +8,19 @@ Use one branch and PR per independently reviewable outcome. If work starts from 
 
 ## Commit and review
 
-Use Conventional Commits by default and add a scope only for an existing module or meaningful project area. Keep each commit reviewable; avoid splitting one cohesive change into mechanical file-by-file commits. For agent-authored changes, identify the agent in the PR and use one `Generated-By` trailer. Start with the agent name. If the run exposes a verified model ID or version, append it in parentheses, without a label: `Generated-By: <agent> (<model-id-or-version>)`. When both are available and the version is not already part of the ID, use `Generated-By: <agent> (<model-id>, <version>)`. If neither is known, use `Generated-By: <agent>` with no parentheses. Do not guess model metadata. Do not attribute work or review to anyone who did not do it.
+### Commit messages
+
+Use Conventional Commits: `<type>[(<scope>)]: <summary>`. Useful defaults are `feat`, `fix`, `refactor`, `docs`, `test`, `chore`, and `ci`; follow a consumer's explicit policy when it differs.
+
+Write the intended outcome in project terms, not the file or tool you touched. Use an established scope only when it narrows the change meaningfully; otherwise omit it. General documentation usually needs no scope, and `repo` is appropriate for repository-wide infrastructure if that scope is used locally. Do not invent scopes just to name a folder or a one-off task. For example, prefer `docs: clarify the release approval step` over `docs: update release.md`.
+
+Keep each commit reviewable. Separate unrelated changes, but do not split one coherent change into mechanical file-by-file commits.
+
+### AI attribution
+
+For agent-authored changes, identify the agent in the PR and use one `Generated-By` trailer. Start with the agent name. If the run exposes a verified model ID or version, append it in parentheses, without a label: `Generated-By: <agent> (<model-id-or-version>)`. When both are available and the version is not already part of the ID, use `Generated-By: <agent> (<model-id>, <version>)`. If neither is known, use `Generated-By: <agent>` with no parentheses. Do not guess model metadata. Do not attribute work or review to anyone who did not do it. A shared technical Git identity does not replace the trailer; reserve human `Co-Authored-By` attribution for real human contributions.
+
+### Pull requests
 
 The PR should explain the outcome, affected areas, scope and acceptance criteria, architectural or documentation impact, relevant verification performed and checks not run. Link an issue only if sharing it with the PR audience is permitted. Note unresolved decisions or checks before requesting review; do not mark the change ready if required checks fail, acceptance criteria are incomplete, or a required architecture decision or behavior check is missing without explanation. A PR is not approval to merge or enable auto-merge.
 
