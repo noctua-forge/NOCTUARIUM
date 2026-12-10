@@ -4,7 +4,7 @@ Choose one starting point and follow links only as needed.
 
 | Task | Start with | Add only if relevant |
 | --- | --- | --- |
-| Feature, bug, refactor, review, test, docs, release, dependency update | [Engineering](engineering.md) | [Workflows](workflows.md), applicable profile |
+| Feature, bug, refactor, review, test, docs, release, dependency update | [Engineering](engineering.md) | [Change and review workflow](changes.md) before writing; applicable profile |
 | Context selection, budgets, or model choice | [Context and measurement](context.md) | [Workflows](workflows.md) |
 | Organization, extensibility or governance | [Architecture](architecture.md) | [ADR 0001](adr/0001-knowledge-first.md), [ADR 0002](adr/0002-scope-and-history.md) |
 | Repository onboarding or version updates | [Integration](integration.md) | [Consumer instructions template](../templates/consumer-agents.md) |

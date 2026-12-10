@@ -1,0 +1,17 @@
+# Change and review workflow
+
+## Before writing
+
+Read the active repository's entry point, local overrides and applicable decisions. Check the target repository and base SHA. Never write directly to the default branch. For agent-authored work, the default branch-name format is `<agent-or-model-name>/<short-description>`. Use a truthful, stable lowercase agent or model slug and a short kebab-case reason, for example `noctua-agent/clarify-branch-workflow`. An explicit local naming rule takes precedence. Human branch naming remains a local choice.
+
+Use one branch and PR per independently reviewable outcome. If work starts from an issue, keep it attached to that issue; nearby changes in the same file are not the same scope. Do not reuse a parked draft, even for a related task, without explicit instruction to continue that draft. Keep unrelated changes, generated artifacts and lockfile updates out unless the approved scope requires them.
+
+## Commit and review
+
+Use Conventional Commits by default and add a scope only for an existing module or meaningful project area. Keep each commit reviewable; avoid splitting one cohesive change into mechanical file-by-file commits. For agent-authored changes, include a truthful `Generated-By: <agent or model name>` trailer and identify the agent in the PR. Do not attribute work or review to anyone who did not do it.
+
+The PR should explain the outcome, affected areas, scope and acceptance criteria, architectural or documentation impact, relevant verification performed and checks not run. Link an issue only if sharing it with the PR audience is permitted. Note unresolved decisions or checks before requesting review; do not mark the change ready if required checks fail, acceptance criteria are incomplete, or a required architecture decision or behavior check is missing without explanation. A PR is not approval to merge or enable auto-merge.
+
+When reviewing an existing PR, first read its scope, relevant discussion and current diff. Check whether a requested change is already present before editing. If it belongs to a different outcome or issue, use a separate branch and PR rather than widening the existing one.
+
+For related guidance, see [engineering defaults](engineering.md) and [traceability](workflows.md).

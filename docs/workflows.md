@@ -1,5 +1,7 @@
 # Workflows and traceability
 
+Before writing or reviewing changes, use the [change and review workflow](changes.md).
+
 | Task | Minimal workflow |
 | --- | --- |
 | Requirements, feature | Record outcome and acceptance criteria; inspect affected boundaries; implement and validate against criteria. |
